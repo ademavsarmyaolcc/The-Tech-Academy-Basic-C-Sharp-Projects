@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Groups the settings used to build this console application. -->
+  <PropertyGroup>
+    <!-- Builds the project as a runnable console executable. -->
+    <OutputType>Exe</OutputType>
+    <!-- Targets the cross-platform .NET 8 runtime. -->
+    <TargetFramework>net8.0</TargetFramework>
+    <!-- Enables nullable reference analysis for safer string handling. -->
+    <Nullable>enable</Nullable>
+    <!-- Keeps using directives explicit so dependencies are visible in the source file. -->
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+</Project>
